@@ -1,0 +1,11 @@
+# Office temporary lock files
+~$*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS / temporary preview directories
+.DS_Store
+Thumbs.db
+chk_*/
